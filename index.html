@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aqsa Noor - Portfolio</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <style>
+        :root {
+            --black: #000000;
+            --navy: #14213D;
+            --orange: #efad08f5;
+            --gray: #E5E5E5;
+            --white: #FFFFFF;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Poppins", sans-serif;
+        }
+
+        body {
+            background: var(--gray);
+            color: var(--navy);
+            transition: 0.3s;
+        }
+
+        /* Dark Mode */
+        body.dark {
+            background: var(--black);
+            color: var(--gray);
+        }
+
+        /* Header */
+        header {
+            background: var(--navy);
+            color: var(--white);
+            padding: 80px 20px;
+            text-align: center;
+            position: relative;
+            border-bottom: 6px solid var(--orange);
+        }
+
+        header h1 {
+            font-size: 48px;
+            font-weight: 600;
+        }
+
+        header p {
+            font-size: 18px;
+            opacity: 0.9;
+        }
+
+        /* Dark Mode Toggle */
+        .dark-toggle {
+            position: absolute;
+            top: 25px;
+            right: 25px;
+            font-size: 25px;
+            cursor: pointer;
+            color: var(--orange);
+        }
+
+        /* Page Container */
+        .container {
+            width: 85%;
+            max-width: 1100px;
+            margin: 40px auto;
+        }
+
+        /* Section */
+        .section {
+            background: var(--white);
+            padding: 30px;
+            margin-bottom: 30px;
+            border-radius: 14px;
+            border-left: 6px solid var(--orange);
+            box-shadow: 0px 6px 16px rgba(0,0,0,0.15);
+            transition: transform 0.3s;
+        }
+
+        .section:hover {
+            transform: translateY(-5px);
+        }
+
+        body.dark .section {
+            background: #0d0d0d;
+        }
+
+        h2 {
+            color: var(--orange);
+            font-size: 26px;
+            margin-bottom: 12px;
+            font-weight: 600;
+        }
+
+        /* Project Cards */
+        .project-card {
+            background: var(--gray);
+            padding: 20px;
+            border-radius: 10px;
+            margin-top: 15px;
+            border-left: 4px solid var(--navy);
+            transition: 0.3s;
+        }
+
+        .project-card:hover {
+            transform: scale(1.03);
+        }
+
+        body.dark .project-card {
+            background: #1a1a1a;
+            border-left-color: var(--orange);
+        }
+
+        /* Social Icons */
+       .social-icons a{
+    font-size: 28px;
+    margin-right: 15px;
+    color: #333;
+    text-decoration: none;
+}
+
+.social-icons a:hover{
+    transform: scale(1.1);
+}
+
+        body.dark .social-icons a {
+            color: var(--gray);
+        }
+
+        /* Contact Form */
+        form input, form textarea {
+            width: 100%;
+            padding: 12px;
+            margin-top: 10px;
+            border-radius: 8px;
+            border: 1px solid var(--navy);
+            background: var(--white);
+        }
+
+        body.dark form input, 
+        body.dark form textarea {
+            background: #111;
+            border: 1px solid var(--orange);
+            color: white;
+        }
+
+        form button {
+            background: var(--orange);
+            color: var(--black);
+            padding: 12px 20px;
+            border: none;
+            border-radius: 6px;
+            margin-top: 15px;
+            cursor: pointer;
+            font-size: 16px;
+            transition: 0.3s;
+            font-weight: 600;
+        }
+
+        form button:hover {
+            background: #ffb738;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: var(--navy);
+            color: var(--white);
+            margin-top: 40px;
+        }
+
+        /* Responsive */
+        @media(max-width: 700px) {
+            header h1 { font-size: 35px; }
+            .container { width: 92%; }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- DARK MODE BUTTON -->
+    <div class="dark-toggle" onclick="document.body.classList.toggle('dark')">
+        <i class="fas fa-moon"></i>
+    </div>
+
+    <!-- HEADER -->
+    <header>
+        <h1 style=" font-style: calc();">AQSA NOOR</h1>
+        <p>Frontend Development Student | Aspiring Full-Stack Developer</p>
+    </header>
+
+    <div class="container">
+
+        <!-- About -->
+        <div class="section">
+            <h2>About Me</h2>
+            <p>
+                I am <strong>Aqsa Noor</strong>, Computer Science undergraduate with hands-on experience building full-stack web applications using HTML, CSS, JavaScript, PHP, and MySQL. Combines strong technical foundations with practical design and content experience from freelance graphic design and social media management. Quick learner seeking an internship to apply development skills in a real-world team environment.
+        </div>
+
+        <!-- Skills -->
+        <div class="section">
+            <h2>Skills</h2>
+            <ul>
+                <li><strong>Languages:</strong> HTML, CSS, JavaScript, PHP (basic), Python (in progress)</li>
+                <li><strong>Database</strong> MySQL</li>
+                <li><strong> Design Tools:</strong>  Canva</li>
+                <li><strong>others</strong> Git, GitHub</li>
+                <li>Responsive Web Design</li>
+            </ul>
+        </div>
+        <!--education-->
+         <div class="section">
+            <h2>Education</h2>
+             <p><strong>BS Computer Science</strong></p>
+            <ul>
+                <li>Semester 6 GPA: 3.7  |  CGPA: 3.3 — Consistently strong academic performance</li>
+                <li>Relevant Coursework: Artificial Intelligence, Object-Oriented Programming, Database Systems, Web Development</li>
+            </ul>
+        </div>
+
+
+        <!-- Experience -->
+        <div class="section">
+            <h2>Experience</h2>
+            <p><strong>Graphic Designer  (1 year)</strong></p>
+            <ul>
+                <li>	Created brand identities, social media visuals, and marketing materials using Canva</li>
+                <li>	Developed strong client communication, project management, and deadline management skills</li>
+           
+            </ul>
+             <p><strong>Social Media Manager  (6 months)  —  Al-Kitab School</strong></p>
+            <ul>
+                <li>	Designed and scheduled engaging social media content across Facebook, Instagram, and other platforms</li>
+                <li>	Created graphics and visual content using design tools to support brand presence</li>
+            </ul>
+             <p><strong>Video Editor  (1 year)</strong></p>
+            <ul>
+                <li>	Edited promotional videos, social media content, and marketing materials</li>
+                <li>	Added transitions, effects, subtitles, and audio enhancements to improve viewer engagement</li>
+           
+            </ul>
+        </div>
+
+        <!-- Projects -->
+        <div class="section">
+            <h2>Projects</h2>
+
+            <div class="project-card">
+                <h3>E-Learning Management System  —  PHP · MySQL · HTML · CSS · JavaScript</h3>
+                <p>Developed a web-based learning management system for students and instructors Implemented course enrollment, video lectures, assignments, and progress-tracking features
+	Designed a responsive user interface and integrated secure user authentication
+</p>
+            </div>
+
+            <div class="project-card">
+                <h3>Crime Investigation Management System  —  MySQL · SQL</h3>
+                <p>Designed and developed a database-driven system to store and manage criminal records, case details, and investigation data
+	Implemented complex SQL queries and optimized database relationships for efficient data retrieval
+.</p>
+            </div>
+
+            <div class="project-card">
+                <h3>Emotion-Based Music Player</h3>
+                <p>A creative project that plays music based on user mood/emotions.</p>
+            </div>
+        </div>
+
+        <!-- Social Media -->
+        <div class="section">
+            <h2>Social Media</h2>
+            <div class="social-icons">
+    <a href="https://github.com/aqsanoor12" target="_blank">
+        <i class="fab fa-github"></i>
+    </a>
+
+    <a href="https://www.linkedin.com/in/aqsa-noor12/" target="_blank">
+        <i class="fab fa-linkedin"></i>
+    </a>
+</div>
+        </div>
+
+      <!-- Contact -->
+<!-- Contact -->
+<div class="section">
+    <h2>Contact Me</h2>
+
+    <p>
+        <i class="fas fa-envelope"></i>
+        Email: <a href="aqsapc94@gmail.com">aqsapc94@gmail.com</a>
+    </p>
+
+    <p>
+        <i class="fab fa-whatsapp"></i>
+        WhatsApp:
+        <a href="https://wa.me/03058379272" target="_blank">
+            Chat on WhatsApp
+        </a>
+    </p>
+</div>
+    <footer>
+         Aqsa Noor — Professional Portfolio
+    </footer>
+
+</body>
+</html>
+
